@@ -1,7 +1,7 @@
 <!-- PROFILE HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Krushna%20Pokharkar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Engineering%20Student%20%7C%20AI%20%26%20Software%20Developer&descAlignY=58&descSize=16" width="100%" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Krushna Pokharkar — Engineering Student, AI and Software Developer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2F9E63&center=true&vCenter=true&width=650&lines=Building+AI-powered+products;Exploring+software+%2B+electronics;Learning+by+building+real-world+systems" alt="Typing SVG" />
@@ -136,6 +136,6 @@ Focused on creating technical learning opportunities and encouraging student-led
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Profile footer banner" />
 
 </div>
