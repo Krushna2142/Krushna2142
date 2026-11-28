@@ -16,15 +16,15 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - 🎓 Second-year Direct Second Year student — **Electronics & Computer Engineering**
 - 🤖 Interested in **Artificial Intelligence, software engineering and electronics**
 - 🛠️ Building practical products that solve real-world problems
-- 🌱 Currently strengthening foundations in DSA, system design and AI engineering
-- ⚡ I enjoy understanding how systems work — from logic circuits to full-stack applications
+- 🌱 Strengthening foundations in DSA, system design, AI engineering and electronics
+- ⚡ Exploring systems from logic gates and circuits to intelligent full-stack applications
 
-## 📊 GitHub Dashboard
+## GitHub Dashboard
 
 <div align="center">
 
@@ -37,11 +37,11 @@
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krushna2142&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
 
-**Contribution activity:** [View live contribution calendar on GitHub](https://github.com/Krushna2142?tab=overview&from=2026-01-01&to=2026-12-31)
+**Contribution activity:** [View GitHub contribution calendar](https://github.com/Krushna2142?tab=overview)
 
 </div>
 
-## 🏆 GitHub Achievements
+## GitHub Achievements
 
 <div align="center">
 
@@ -51,7 +51,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -87,9 +87,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>More experiments</h3>
-      I also work on data structures, automation, web applications and AI-focused prototypes.
-      <br/><br/>
-      Browse my repositories to see experiments and ongoing work.
+      Data structures, automation, web applications and AI-focused prototypes.
       <br/><br/>
       <a href="https://github.com/Krushna2142?tab=repositories">View all repositories →</a>
     </td>
@@ -98,15 +96,15 @@
 
 ---
 
-## 🧠 Skills & Technologies
+## Skills & Technologies
 
 <div align="center">
 
-**Programming Languages**
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="C, C++, Java, Python, JavaScript and TypeScript" />
 
-**AI, Machine Learning & LLM Engineering**
+### AI, Machine Learning & LLM Engineering
 
 <img src="https://img.shields.io/badge/Artificial_Intelligence-2F9E63?style=for-the-badge" alt="Artificial Intelligence" />
 <img src="https://img.shields.io/badge/Machine_Learning-203A43?style=for-the-badge" alt="Machine Learning" />
@@ -116,38 +114,49 @@
 <img src="https://img.shields.io/badge/Intelligent_Automation-148F77?style=for-the-badge" alt="Intelligent Automation" />
 <img src="https://img.shields.io/badge/NVIDIA_Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron" />
 
-**Frontend, Backend & APIs**
+### Frontend, Backend & APIs
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,spring,fastapi" alt="React, Next.js, Node.js, NestJS, Spring Boot and FastAPI" />
 
-**Databases, Dev Tools & Platforms**
+### Databases, Dev Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,git,github,vscode,linux" alt="PostgreSQL, Supabase, Prisma, Git, GitHub, VS Code and Linux" />
 
-**Core Computer Science & Engineering**
+### Electronics, Embedded Systems & Hardware
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab" alt="Arduino, Raspberry Pi and MATLAB" />
+
+<img src="https://img.shields.io/badge/Digital_Electronics-34495E?style=for-the-badge" alt="Digital Electronics" />
+<img src="https://img.shields.io/badge/Logic_Design-2874A6?style=for-the-badge" alt="Logic Design" />
+<img src="https://img.shields.io/badge/Microcontrollers-148F77?style=for-the-badge" alt="Microcontrollers" />
+<img src="https://img.shields.io/badge/Embedded_Systems-203A43?style=for-the-badge" alt="Embedded Systems" />
+<img src="https://img.shields.io/badge/IoT-6C5CE7?style=for-the-badge" alt="Internet of Things" />
+<img src="https://img.shields.io/badge/VLSI_Fundamentals-34495E?style=for-the-badge" alt="VLSI Fundamentals" />
+<img src="https://img.shields.io/badge/Circuit_Analysis-2874A6?style=for-the-badge" alt="Circuit Analysis" />
+
+### Core Computer Science
 
 <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-34495E?style=for-the-badge" alt="Data Structures and Algorithms" />
 <img src="https://img.shields.io/badge/Object_Oriented_Programming-34495E?style=for-the-badge" alt="Object Oriented Programming" />
 <img src="https://img.shields.io/badge/REST_APIs-2874A6?style=for-the-badge" alt="REST APIs" />
 <img src="https://img.shields.io/badge/Database_Design-2874A6?style=for-the-badge" alt="Database Design" />
 <img src="https://img.shields.io/badge/System_Design-148F77?style=for-the-badge" alt="System Design" />
-<img src="https://img.shields.io/badge/Electronics_%26_Digital_Systems-6C5CE7?style=for-the-badge" alt="Electronics and Digital Systems" />
 
 </div>
 
-<sub>Areas of active learning and project work — not a claim of expert-level proficiency in every technology.</sub>
+<sub>Logos represent technologies and areas of learning/project work — not expert-level proficiency in every item.</sub>
 
 ---
 
-## 🤝 Leadership & Community
+## Leadership & Community
 
 - **Student Chairperson** — IEEE Student Branch, Jaihind College of Engineering
 - **IEEE Technical Head**
 - **E-Tech Technical Head**
 
-Focused on creating technical learning opportunities and encouraging student-led engineering initiatives.
+Focused on technical learning opportunities and student-led engineering initiatives.
 
-## 💡 What Drives Me
+## What Drives Me
 
 > Build to solve real problems. Understand fundamentals. Learn by creating. Keep improving.
 
