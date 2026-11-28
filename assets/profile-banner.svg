@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Krushna Pokharkar — Engineering Student, AI and Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="52%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#2C5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9BE7B0"/>
+      <stop offset="100%" stop-color="#48C78E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <circle cx="1040" cy="42" r="170" fill="#ffffff" opacity=".035"/>
+  <circle cx="1110" cy="235" r="210" fill="#48C78E" opacity=".07"/>
+  <path d="M0 208 C190 160 290 270 480 210 S790 160 980 210 S1110 235 1200 190 L1200 260 L0 260Z" fill="#48C78E" opacity=".12"/>
+  <path d="M0 228 C200 190 320 280 520 225 S850 185 1030 225 S1140 238 1200 215" fill="none" stroke="#9BE7B0" stroke-width="2" opacity=".42"/>
+  <text x="72" y="112" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Krushna Pokharkar</text>
+  <rect x="74" y="137" width="82" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="72" y="180" fill="#D7E8E4" font-family="Segoe UI, Arial, sans-serif" font-size="23">Engineering Student  |  AI &amp; Software Developer</text>
+  <text x="74" y="218" fill="#A9C9C1" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2">BUILD  ·  LEARN  ·  INNOVATE</text>
+</svg>
