@@ -37,14 +37,16 @@
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krushna2142&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krushna2142&theme=github-compact&hide_border=true&area=true" width="98%" alt="Contribution activity graph" />
+**Contribution activity:** [View live contribution calendar on GitHub](https://github.com/Krushna2142?tab=overview&from=2026-01-01&to=2026-12-31)
 
 </div>
 
 ## 🏆 GitHub Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Krushna2142&theme=flat&no-frame=true&no-bg=true&row=1&column=6" width="98%" alt="GitHub trophies" />
+
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-203A43?style=for-the-badge&logo=github)](https://github.com/Krushna2142?tab=repositories) [![Contributions](https://img.shields.io/badge/View-Contributions-2F9E63?style=for-the-badge&logo=github)](https://github.com/Krushna2142?tab=overview)
+
 </div>
 
 ---
