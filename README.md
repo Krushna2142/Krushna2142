@@ -98,23 +98,44 @@
 
 ---
 
-## 🧰 Technology Stack
+## 🧠 Skills & Technologies
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="C, C++, Java, Python, JavaScript and TypeScript" />
 
-**Frameworks & Platforms**
+**AI, Machine Learning & LLM Engineering**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,spring,fastapi" alt="Frameworks" />
+<img src="https://img.shields.io/badge/Artificial_Intelligence-2F9E63?style=for-the-badge" alt="Artificial Intelligence" />
+<img src="https://img.shields.io/badge/Machine_Learning-203A43?style=for-the-badge" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/LLM_Integration-6C5CE7?style=for-the-badge" alt="LLM Integration" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-34495E?style=for-the-badge" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/Document_Intelligence-2874A6?style=for-the-badge" alt="Document Intelligence" />
+<img src="https://img.shields.io/badge/Intelligent_Automation-148F77?style=for-the-badge" alt="Intelligent Automation" />
+<img src="https://img.shields.io/badge/NVIDIA_Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron" />
 
-**Databases & Tools**
+**Frontend, Backend & APIs**
 
-<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,git,github,vscode" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,spring,fastapi" alt="React, Next.js, Node.js, NestJS, Spring Boot and FastAPI" />
+
+**Databases, Dev Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,git,github,vscode,linux" alt="PostgreSQL, Supabase, Prisma, Git, GitHub, VS Code and Linux" />
+
+**Core Computer Science & Engineering**
+
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-34495E?style=for-the-badge" alt="Data Structures and Algorithms" />
+<img src="https://img.shields.io/badge/Object_Oriented_Programming-34495E?style=for-the-badge" alt="Object Oriented Programming" />
+<img src="https://img.shields.io/badge/REST_APIs-2874A6?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Database_Design-2874A6?style=for-the-badge" alt="Database Design" />
+<img src="https://img.shields.io/badge/System_Design-148F77?style=for-the-badge" alt="System Design" />
+<img src="https://img.shields.io/badge/Electronics_%26_Digital_Systems-6C5CE7?style=for-the-badge" alt="Electronics and Digital Systems" />
 
 </div>
+
+<sub>Areas of active learning and project work — not a claim of expert-level proficiency in every technology.</sub>
 
 ---
 
